@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINO MADE world. | 輝く人と人を結ぶカスタムオーダー・ノベルティ制作</title>
+    <!-- Tailwind CSS for modern styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            light: '#FFFDF9',
+                            primary: '#E6B422', // Gold / Shine
+                            dark: '#2C3E50',    // Navy / Trust
+                            accent: '#FDF6E2',  // Soft gold light
+                            text: '#4A4A4A'     // Charcoal for readability
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['"Noto Sans JP"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <!-- Lucide Icons via CDN for clean, vector icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .serif-font {
+            font-family: 'Playfair Display', 'Noto Sans JP', serif;
+        }
+        /* Custom subtle glowing gradient background */
+        .glow-bg {
+            background: radial-gradient(circle at 10% 20%, rgba(255, 253, 240, 1) 0%, rgba(230, 243, 255, 0.5) 100%);
+        }
+    </style>
+</head>
+<body class="bg-brand-light text-brand-text font-sans antialiased">
+
+    <!-- Header Navigation -->
+    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-amber-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="serif-font text-2xl font-semibold tracking-wider text-brand-dark">LINO MADE world.</span>
+                <span class="text-[9px] text-brand-primary tracking-widest uppercase font-medium mt-0.5">Custom Order & Novelty</span>
+            </div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-brand-dark/80">
+                <a href="#about" class="hover:text-brand-primary transition-colors">想い</a>
+                <a href="#features" class="hover:text-brand-primary transition-colors">選ばれる理由</a>
+                <a href="#products" class="hover:text-brand-primary transition-colors">商品カテゴリ</a>
+                <a href="#steps" class="hover:text-brand-primary transition-colors">制作フロー</a>
+                <a href="#faq" class="hover:text-brand-primary transition-colors">よくある質問</a>
+            </nav>
+            <div>
+                <a href="#contact" class="bg-brand-primary hover:bg-amber-600 text-white font-bold px-6 py-2.5 rounded-full text-sm shadow-md shadow-amber-500/10 transition-all transform hover:-translate-y-0.5">
+                    無料相談・見積もり
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="glow-bg relative overflow-hidden pt-12 pb-24 md:pt-24 md:pb-32 border-b border-amber-50">
+        <!-- Abstract light circles in background -->
+        <div class="absolute top-1/4 left-1/4 w-96 h-96 bg-yellow-100/40 rounded-full blur-3xl -z-10"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-blue-100/30 rounded-full blur-3xl -z-10"></div>
+
+        <div class="max-w-4xl mx-auto text-center px-6">
+            <p class="serif-font text-brand-primary text-lg md:text-xl tracking-widest font-semibold mb-4">LINO MADE world.</p>
+            <h1 class="text-3xl md:text-5xl lg:text-6xl font-bold text-brand-dark leading-tight tracking-wide mb-8">
+                輝く人と人を、<br class="md:hidden">デザインで結ぶ。
+            </h1>
+            <p class="text-base md:text-lg text-brand-dark/70 max-w-2xl mx-auto leading-relaxed mb-12">
+                企業ノベルティ、ショップのオリジナルグッズ、大切な記念品まで。<br class="hidden md:inline">
+                「贈る人」と「受け取る人」に美しい光が灯るような、<br class="hidden md:inline">
+                高品質なカスタムオーダーメイドをご提案します。
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#contact" class="w-full sm:w-auto bg-brand-primary hover:bg-amber-600 text-white font-bold text-lg px-10 py-5 rounded-full shadow-lg shadow-amber-500/20 transition-all transform hover:-translate-y-1 text-center">
+                    無料お見積もり・相談する
+                </a>
+                <a href="#products" class="w-full sm:w-auto bg-white/90 hover:bg-white text-brand-dark border border-amber-200 font-medium text-lg px-10 py-5 rounded-full transition-all text-center">
+                    商品ラインナップを見る
+                </a>
+            </div>
+            <!-- Trust badges/small highlights -->
+            <div class="mt-16 flex flex-wrap justify-center gap-6 md:gap-12 text-xs md:text-sm text-brand-dark/60">
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-primary"></i> 1点・小ロット対応可能</span>
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-primary"></i> 国内の厳選専門工場にてプリント</span>
+                <span class="flex items-center gap-2"><i data-lucide="check-circle" class="w-4 h-4 text-brand-primary"></i> 丁寧なデザイン配置サポート</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Concept Section -->
+    <section id="about" class="py-20 md:py-28 bg-white">
+        <div class="max-w-4xl mx-auto px-6 text-center">
+            <span class="text-brand-primary text-xs font-bold tracking-widest uppercase block mb-3">About the Concept</span>
+            <h2 class="text-2xl md:text-4xl font-bold text-brand-dark mb-10 leading-snug">
+                世界にひとつだけの、輝きを結ぶ場所
+            </h2>
+            <div class="max-w-2xl mx-auto text-left text-brand-dark/80 leading-loose space-y-6 text-sm md:text-base">
+                <p>
+                    ショップ名である「LINO（リノ）」には、ハワイ語で<strong class="text-brand-primary font-semibold">“輝く”</strong>、そして<strong class="text-brand-primary font-semibold">“人と人を結ぶ”</strong>という美しい意味が込められています。
+                </p>
+                <p>
+                    私たちが目指すのは、単にブランドロゴや文字を製品に刻印するだけの一過性のグッズ製作ではありません。
+                </p>
+                <p>
+                    それを使う人が毎日をちょっぴり特別に感じ、贈った人と受け取った人の間に、言葉以上の温かい絆が生まれること。そんな「心ときめく価値」を宿した、洗練されたオリジナルアイテムをお届けいたします。
+                </p>
+                <p>
+                    個人ショップのこだわりノベルティから、法人の本格的なオリジナル製品まで。あなたの特別な「作りたい」に寄り添い、丁寧に伴走します。
+                </p>
+            </div>
+            <div class="mt-12 flex justify-center">
+                <div class="h-[1px] w-20 bg-brand-primary/40"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 md:py-24 bg-brand-accent/40 border-y border-amber-100">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-primary text-xs font-bold tracking-widest uppercase block mb-2">Our Quality</span>
+                <h2 class="text-2xl md:text-4xl font-bold text-brand-dark">LINO MADE world. が選ばれる3つの理由</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-amber-100/50 flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-brand-accent flex items-center justify-center mb-6">
+                        <i data-lucide="sparkles" class="w-8 h-8 text-brand-primary"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-bold text-brand-dark mb-4">貰って、使って、嬉しいデザイン品質</h3>
+                    <p class="text-sm text-brand-dark/70 leading-relaxed">
+                        よくある安価でチープな記念品ではなく、トレンドを意識したスタイリッシュなベースアイテムを厳選。実用性とデザイン性を兼ね備え、誰もが日常使いしたくなる仕上がりをお約束します。
+                    </p>
+                </div>
+                <!-- Feature 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-amber-100/50 flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-brand-accent flex items-center justify-center mb-6">
+                        <i data-lucide="layers" class="w-8 h-8 text-brand-primary"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-bold text-brand-dark mb-4">個人の方から企業まで安心の小ロット対応</h3>
+                    <p class="text-sm text-brand-dark/70 leading-relaxed">
+                        「個人の記念に少しだけ作りたい」「イベントや店舗で大量に配りたい」など、あらゆる数量のご要望に柔軟に対応。ムダのない最適な生産スケジュールをご提案します。
+                    </p>
+                </div>
+                <!-- Feature 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-amber-100/50 flex flex-col items-center text-center">
+                    <div class="w-16 h-16 rounded-full bg-brand-accent flex items-center justify-center mb-6">
+                        <i data-lucide="message-square-heart" class="w-8 h-8 text-brand-primary"></i>
+                    </div>
+                    <h3 class="text-lg md:text-xl font-bold text-brand-dark mb-4">知識ゼロでも安心のデザイン配置サポート</h3>
+                    <p class="text-sm text-brand-dark/70 leading-relaxed">
+                        「手元にロゴ画像しかない」「どんな色でプリントすればいいか悩む」という方もご安心ください。専任スタッフが、アイテムとの親和性や最も美しく見えるバランスをご提案いたします。
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase (Placeholders) -->
+    <section id="products" class="py-20 md:py-28 bg-white">
+        <div class="max-w-6xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-primary text-xs font-bold tracking-widest uppercase block mb-2">Products Category</span>
+                <h2 class="text-2xl md:text-4xl font-bold text-brand-dark mb-4">お作りいただけるオリジナルアイテム</h2>
+                <p class="text-sm md:text-base text-brand-dark/60 max-w-lg mx-auto">
+                    日常に寄り添い、長く使っていただける豊富なラインナップから、あなたのブランドを体現するプロダクトをお選びください。
+                </p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Bag -->
+                <div class="group bg-brand-light rounded-xl overflow-hidden border border-amber-100/40 hover:border-brand-primary/50 transition-all duration-300">
+                    <div class="aspect-square bg-stone-100 flex items-center justify-center relative overflow-hidden">
+                        <!-- Simulated Product Image / Placeholder -->
+                        <div class="absolute inset-0 bg-gradient-to-tr from-amber-50 to-blue-50/30"></div>
+                        <i data-lucide="shopping-bag" class="w-16 h-16 text-brand-dark/20 group-hover:scale-110 transition-transform duration-300 relative z-10"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-brand-dark mb-1">BAG & POUCH</h3>
+                        <p class="text-xs text-brand-primary font-medium mb-3">トートバッグ・エコバッグ・ポーチ</p>
+                        <p class="text-xs text-brand-dark/70 leading-relaxed">キャンバス地や再生ポリエステルなど、エシカルかつ毎日愛用される人気定番アイテム。</p>
+                    </div>
+                </div>
+                <!-- Tumbler -->
+                <div class="group bg-brand-light rounded-xl overflow-hidden border border-amber-100/40 hover:border-brand-primary/50 transition-all duration-300">
+                    <div class="aspect-square bg-stone-100 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-amber-50 to-blue-50/30"></div>
+                        <i data-lucide="cup-towel" class="w-16 h-16 text-brand-dark/20 group-hover:scale-110 transition-transform duration-300 relative z-10"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-brand-dark mb-1">KITCHEN & TUMBLER</h3>
+                        <p class="text-xs text-brand-primary font-medium mb-3">ステンレスボトル・タンブラー</p>
+                        <p class="text-xs text-brand-dark/70 leading-relaxed">オフィスやアウトドアを彩る保温・保冷タンブラーや、耐久性に優れたエコな食器類。</p>
+                    </div>
+                </div>
+                <!-- Stationery -->
+                <div class="group bg-brand-light rounded-xl overflow-hidden border border-amber-100/40 hover:border-brand-primary/50 transition-all duration-300">
+                    <div class="aspect-square bg-stone-100 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-amber-50 to-blue-50/30"></div>
+                        <i data-lucide="book-open" class="w-16 h-16 text-brand-dark/20 group-hover:scale-110 transition-transform duration-300 relative z-10"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-brand-dark mb-1">STATIONERY</h3>
+                        <p class="text-xs text-brand-primary font-medium mb-3">ノート・ペン・PCケース</p>
+                        <p class="text-xs text-brand-dark/70 leading-relaxed">ビジネスを彩るスマートなステーショナリー。洗練されたノベルティとして圧倒的な満足度を誇ります。</p>
+                    </div>
+                </div>
+                <!-- Apparel -->
+                <div class="group bg-brand-light rounded-xl overflow-hidden border border-amber-100/40 hover:border-brand-primary/50 transition-all duration-300">
+                    <div class="aspect-square bg-stone-100 flex items-center justify-center relative overflow-hidden">
+                        <div class="absolute inset-0 bg-gradient-to-tr from-amber-50 to-blue-50/30"></div>
+                        <i data-lucide="shirt" class="w-16 h-16 text-brand-dark/20 group-hover:scale-110 transition-transform duration-300 relative z-10"></i>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-bold text-brand-dark mb-1">APPAREL & OTHERS</h3>
+                        <p class="text-xs text-brand-primary font-medium mb-3">Tシャツ・ウェア・雑貨</p>
+                        <p class="text-xs text-brand-dark/70 leading-relaxed">イベントの一体感を高めるチームウェア、生活を少し豊かにするクオリティの高い日常雑貨。</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Note about unmentioned supplier -->
+            <p class="text-center text-xs text-brand-dark/50 mt-12 italic">
+                ※上記の他にも数百種類におよぶ高品質なベースプロダクトからお選びいただけます。詳しくはお問い合わせください。
+            </p>
+        </div>
+    </section>
+
+    <!-- Workflow Steps -->
+    <section id="steps" class="py-20 md:py-24 bg-brand-accent/40 border-t border-amber-100">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-primary text-xs font-bold tracking-widest uppercase block mb-2">Order Flow</span>
+                <h2 class="text-2xl md:text-4xl font-bold text-brand-dark">完成までの4つのステップ</h2>
+            </div>
+
+            <div class="relative">
+                <!-- Vertical progress line in desktop -->
+                <div class="hidden md:block absolute left-1/2 top-4 bottom-4 w-0.5 bg-amber-200 -translate-x-1/2"></div>
+
+                <div class="space-y-12 md:space-y-20">
+                    <!-- Step 1 -->
+                    <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                        <div class="md:w-1/2 text-center md:text-right">
+                            <h3 class="text-xl font-bold text-brand-dark mb-2">Step 1. お問い合わせ・ご相談</h3>
+                            <p class="text-sm text-brand-dark/70 leading-relaxed">
+                                まずはページ下部のお問い合わせフォーム、またはメールよりご連絡ください。「こんなアイテムを探している」「数量や予算、納期はこれくらい」といったざっくりしたイメージで構いません。
+                            </p>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-brand-primary text-white font-bold flex items-center justify-center z-10 shadow-md">1</div>
+                        <div class="md:w-1/2 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="relative flex flex-col md:flex-row-reverse items-center gap-8 md:gap-16">
+                        <div class="md:w-1/2 text-center md:text-left">
+                            <h3 class="text-xl font-bold text-brand-dark mb-2">Step 2. ご提案＆お見積もり</h3>
+                            <p class="text-sm text-brand-dark/70 leading-relaxed">
+                                ご希望にそったベースアイテムをご提案し、プリント位置やサイズを決定。無料でお見積もりと、仕上がり予想イメージをお出しします。お見積もりにご納得いただいてから正式な制作へと進みます。
+                            </p>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-brand-primary text-white font-bold flex items-center justify-center z-10 shadow-md">2</div>
+                        <div class="md:w-1/2 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="relative flex flex-col md:flex-row items-center gap-8 md:gap-16">
+                        <div class="md:w-1/2 text-center md:text-right">
+                            <h3 class="text-xl font-bold text-brand-dark mb-2">Step 3. デザイン入稿・生産</h3>
+                            <p class="text-sm text-brand-dark/70 leading-relaxed">
+                                お手持ちのロゴデータ（イラストレーター・画像ファイルなど）を製品サイズに合わせて美しくレイアウト。デザインが最終確定しましたら、国内の専門加工工場にて、一つひとつ心を込めて丁寧にプリント・加工します。
+                            </p>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-brand-primary text-white font-bold flex items-center justify-center z-10 shadow-md">3</div>
+                        <div class="md:w-1/2 hidden md:block"></div>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="relative flex flex-col md:flex-row-reverse items-center gap-8 md:gap-16">
+                        <div class="md:w-1/2 text-center md:text-left">
+                            <h3 class="text-xl font-bold text-brand-dark mb-2">Step 4. 検品・丁寧にお届け</h3>
+                            <p class="text-sm text-brand-dark/70 leading-relaxed">
+                                加工が完了したアイテムを厳しく検品し、梱包。ご指定の日程・配送先にスピーディーにお届けします。世界にひとつ、輝くあなただけのカスタムメイドグッズの完成です。
+                            </p>
+                        </div>
+                        <div class="absolute left-1/2 -translate-x-1/2 w-10 h-10 rounded-full bg-brand-primary text-white font-bold flex items-center justify-center z-10 shadow-md">4</div>
+                        <div class="md:w-1/2 hidden md:block"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 md:py-28 bg-white">
+        <div class="max-w-3xl mx-auto px-6">
+            <div class="text-center mb-16">
+                <span class="text-brand-primary text-xs font-bold tracking-widest uppercase block mb-2">Frequently Asked Questions</span>
+                <h2 class="text-2xl md:text-4xl font-bold text-brand-dark">よくあるご質問</h2>
+            </div>
+
+            <div class="space-y-4">
+                <!-- Q1 -->
+                <div class="border border-amber-100 rounded-xl p-5 md:p-6 bg-brand-light">
+                    <button class="w-full flex justify-between items-center text-left font-bold text-brand-dark text-sm md:text-base focus:outline-none" onclick="toggleFaq(this)">
+                        <span>Q. 初めてのノベルティ作りですが、注文方法が分からなくても大丈夫ですか？</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-primary transition-transform duration-200"></i>
+                    </button>
+                    <div class="mt-4 text-xs md:text-sm text-brand-dark/70 leading-relaxed hidden">
+                        A. はい、もちろん大歓迎です！「この種類のバッグで作りたい」「イベントで配りたい」といった大まかなイメージをお知らせいただくだけで、専門のスタッフがアイテム選定からデザインの配置確認、数量のご提案までゼロから丁寧にガイドいたします。
+                    </div>
+                </div>
+
+                <!-- Q2 -->
+                <div class="border border-amber-100 rounded-xl p-5 md:p-6 bg-brand-light">
+                    <button class="w-full flex justify-between items-center text-left font-bold text-brand-dark text-sm md:text-base focus:outline-none" onclick="toggleFaq(this)">
+                        <span>Q. 最小何個（ロット）から作成してもらえますか？</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-primary transition-transform duration-200"></i>
+                    </button>
+                    <div class="mt-4 text-xs md:text-sm text-brand-dark/70 leading-relaxed hidden">
+                        A. お選びいただくアイテムによって異なりますが、多くの製品で10個〜30個程度からオーダーを承っております（アイテムによっては1点からの少量生産が可能なものもございます）。ご希望のアイテムをご相談の際にお気軽にお尋ねください。
+                    </div>
+                </div>
+
+                <!-- Q3 -->
+                <div class="border border-amber-100 rounded-xl p-5 md:p-6 bg-brand-light">
+                    <button class="w-full flex justify-between items-center text-left font-bold text-brand-dark text-sm md:text-base focus:outline-none" onclick="toggleFaq(this)">
+                        <span>Q. ロゴデータや画像データはどのような形式で送ればいいですか？</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-primary transition-transform duration-200"></i>
+                    </button>
+                    <div class="mt-4 text-xs md:text-sm text-brand-dark/70 leading-relaxed hidden">
+                        A. 基本的にはAdobe Illustratorのパスデータ（ai形式・アウトライン化済）を推奨しておりますが、JPEG、PNG、PDF、手書きのイラストなどでも対応可能です。ご入稿後に、弊社のスタッフがプリント可能かどうかチェックし、必要に応じて最適なデータ調整を行います。
+                    </div>
+                </div>
+
+                <!-- Q4 -->
+                <div class="border border-amber-100 rounded-xl p-5 md:p-6 bg-brand-light">
+                    <button class="w-full flex justify-between items-center text-left font-bold text-brand-dark text-sm md:text-base focus:outline-none" onclick="toggleFaq(this)">
+                        <span>Q. 見積もりや仕上がりイメージの作成に、料金はかかりますか？</span>
+                        <i data-lucide="chevron-down" class="w-5 h-5 text-brand-primary transition-transform duration-200"></i>
+                    </button>
+                    <div class="mt-4 text-xs md:text-sm text-brand-dark/70 leading-relaxed hidden">
+                        A. お見積もりや仕上がりイメージ案のご提示は、正式にご契約（生産開始）いただくまで、すべて【完全無料】となっております。まずはお試しに「自分のロゴが入った仕上がりを見てみたい」という場合もお気軽にご依頼ください。
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inquiry Form (Interactive Mockup) -->
+    <section id="contact" class="py-20 md:py-28 bg-brand-accent/30 border-t border-amber-100 relative">
+        <div class="absolute inset-0 bg-gradient-to-b from-transparent to-brand-accent/60 pointer-events-none"></div>
+        <div class="max-w-3xl mx-auto px-6 relative z-10">
+            <div class="text-center mb-12">
+                <span class="text-brand-primary text-xs font-bold tracking-widest uppercase block mb-2">Contact Us</span>
+                <h2 class="text-2xl md:text-4xl font-bold text-brand-dark mb-4">無料相談・お見積もりフォーム</h2>
+                <p class="text-sm text-brand-dark/70 max-w-lg mx-auto leading-relaxed">
+                    オリジナル製品のご相談、サンプル・見積もりのご希望、その他「こんなものは作れる？」といった疑問まで、まずはお気軽にご相談ください。
+                </p>
+            </div>
+
+            <!-- Real-looking Form with Client-side feedback on submit -->
+            <form id="contactForm" onsubmit="handleFormSubmit(event)" class="bg-white p-6 md:p-10 rounded-2xl shadow-xl shadow-amber-500/5 border border-amber-100">
+                <div class="space-y-6">
+                    <!-- Company / Org -->
+                    <div>
+                        <label for="company" class="block text-xs font-bold uppercase tracking-wider text-brand-dark mb-1">会社名・ショップ名 （個人のお客様は空欄で構いません）</label>
+                        <input type="text" id="company" name="company" placeholder="例) LINO MADE salon" class="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary text-sm transition-all">
+                    </div>
+
+                    <!-- Name -->
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-xs font-bold uppercase tracking-wider text-brand-dark mb-1">お名前 <span class="text-red-500 font-normal">※必須</span></label>
+                            <input type="text" id="name" name="name" required placeholder="例) 山田 太郎" class="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary text-sm transition-all">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-xs font-bold uppercase tracking-wider text-brand-dark mb-1">メールアドレス <span class="text-red-500 font-normal">※必須</span></label>
+                            <input type="email" id="email" name="email" required placeholder="例) example@linomade.world" class="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary text-sm transition-all">
+                        </div>
+                    </div>
+
+                    <!-- Category Choice -->
+                    <div>
+                        <label for="category" class="block text-xs font-bold uppercase tracking-wider text-brand-dark mb-1">ご検討中のアイテム <span class="text-red-500 font-normal">※必須</span></label>
+                        <select id="category" name="category" required class="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary text-sm transition-all bg-white text-stone-600">
+                            <option value="">選択してください</option>
+                            <option value="bag">バッグ・ポーチ類</option>
+                            <option value="tumbler">ボトル・タンブラー類</option>
+                            <option value="stationery">ステーショナリー類</option>
+                            <option value="apparel">Tシャツ・アパレル類</option>
+                            <option value="other">その他・相談して決めたい</option>
+                        </select>
+                    </div>
+
+                    <!-- Quantity & Budget -->
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="quantity" class="block text-xs font-bold uppercase tracking-wider text-brand-dark mb-1">検討中の数量（目安）</label>
+                            <input type="text" id="quantity" name="quantity" placeholder="例) 約50個" class="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary text-sm transition-all">
+                        </div>
+                        <div>
+                            <label for="date" class="block text-xs font-bold uppercase tracking-wider text-brand-dark mb-1">ご希望の納期</label>
+                            <input type="text" id="date" name="date" placeholder="例) 〇月末までに納品希望" class="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary text-sm transition-all">
+                        </div>
+                    </div>
+
+                    <!-- Inquiry Details -->
+                    <div>
+                        <label for="message" class="block text-xs font-bold uppercase tracking-wider text-brand-dark mb-1">お問い合わせ内容・デザインのご要望</label>
+                        <textarea id="message" name="message" rows="5" placeholder="「このアイテムにロゴを入れたい」「デザインについて相談したい」など自由にご記入ください。" class="w-full px-4 py-3 rounded-lg border border-stone-200 focus:outline-none focus:border-brand-primary focus:ring-1 focus:ring-brand-primary text-sm transition-all"></textarea>
+                    </div>
+
+                    <!-- Privacy policy check -->
+                    <div class="flex items-start gap-2.5 pt-2">
+                        <input type="checkbox" id="agree" required class="mt-1 accent-brand-primary">
+                        <label for="agree" class="text-xs text-brand-dark/70 leading-relaxed cursor-pointer select-none">
+                            個人情報の取り扱い（プライバシーポリシー）に同意して送信します。
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="pt-4">
+                        <button type="submit" class="w-full bg-brand-primary hover:bg-amber-600 text-white font-bold text-lg py-4 rounded-full shadow-lg shadow-amber-500/20 transition-all transform hover:-translate-y-0.5">
+                            入力内容を送信する
+                        </button>
+                    </div>
+                </div>
+            </form>
+
+            <!-- Success Screen (Initially Hidden) -->
+            <div id="successMessage" class="hidden bg-white p-8 md:p-12 rounded-2xl shadow-xl shadow-amber-500/5 border border-amber-100 text-center">
+                <div class="w-16 h-16 rounded-full bg-amber-100 flex items-center justify-center mx-auto mb-6">
+                    <i data-lucide="mail-check" class="w-8 h-8 text-brand-primary"></i>
+                </div>
+                <h3 class="text-2xl font-bold text-brand-dark mb-4">お問い合わせを送信しました</h3>
+                <p class="text-sm text-brand-dark/70 leading-relaxed max-w-md mx-auto mb-8">
+                    この度はお問い合わせいただき、誠にありがとうございます。内容を確認の上、通常2営業日以内に専任スタッフよりご連絡いたします。
+                </p>
+                <button onclick="resetForm()" class="bg-brand-dark hover:bg-slate-800 text-white font-bold px-8 py-3 rounded-full text-sm transition-colors">
+                    フォームに戻る
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white/80 py-12 border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <span class="serif-font text-2xl font-semibold tracking-wider text-white">LINO MADE world.</span>
+                <p class="text-[10px] text-brand-primary tracking-widest mt-1">輝く人と人を結ぶオーダーメイド</p>
+            </div>
+            <div class="flex gap-8 text-xs text-white/60">
+                <a href="#about" class="hover:text-brand-primary transition-colors">想い</a>
+                <a href="#products" class="hover:text-brand-primary transition-colors">商品カテゴリー</a>
+                <a href="#contact" class="hover:text-brand-primary transition-colors">お問い合わせ</a>
+            </div>
+            <div class="text-xs text-white/40">
+                &copy; 2026 LINO MADE world. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts for Interaction -->
+    <script>
+        // Initialize Lucide Icons
+        lucide.createIcons();
+
+        // FAQ accordion toggle logic
+        function toggleFaq(button) {
+            const answerDiv = button.nextElementSibling;
+            const icon = button.querySelector('[data-lucide="chevron-down"]');
+            
+            answerDiv.classList.toggle('hidden');
+            if (answerDiv.classList.contains('hidden')) {
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Mock Submission logic (Frontend experience only)
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            // Hide Form and Show Success Message
+            document.getElementById('contactForm').classList.add('hidden');
+            document.getElementById('successMessage').classList.remove('hidden');
+
+            // Scroll down slightly so success banner is fully in view
+            document.getElementById('contact').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function resetForm() {
+            document.getElementById('contactForm').reset();
+            document.getElementById('contactForm').classList.remove('hidden');
+            document.getElementById('successMessage').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
